@@ -8,5 +8,5 @@
     ขั้นแรกให้เปิด Terminal ขึ้นมาก่อน จากนั้นทำการสร้าง Project โดยใช้คำสั่ง 
 django-admin startproject (ชื่อ Project)
 
-
+![Image 1](https://ibb.co/c0NY5a)
 ```
